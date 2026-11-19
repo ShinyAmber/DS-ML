@@ -222,6 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
+# Cositas Amber
 .venv
 data/raw/TMDB_movie_dataset_v11-selected-columns.csv
+notebooks/Proyecto_ML_final.ipynb
