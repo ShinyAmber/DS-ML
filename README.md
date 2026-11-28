@@ -166,13 +166,15 @@ Proyecto_ML/
 │
 ├── src/
 │   ├── data_processing.py
-│   └── training.py
+│   ├── training.py
+|   └── evaluation.py
 │
 ├── models/
 │   └── final_model.pkl
 │
-├── reports/
-│   └── figures/
+├── docs/
+|   ├── memoria.md
+|   └── Presentacion - Presentación - Machine Learning.pdf
 │
 ├── requirements.txt
 │
