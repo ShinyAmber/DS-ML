@@ -230,3 +230,4 @@ notebooks/Proyecto_ML_final.ipynb
 **/AMBER_*
 .venv-windows
 notebooks/02_LimpiezaEDA.html
+.DS_Store

@@ -147,17 +147,20 @@ Un modelo de estas características podría resultar útil para:
 ## 7. Estructura del repositorio
 
 ```text
-Proyecto_ML/
+DS-ML/
 │
 ├── data/
 │   ├── raw/
-│   │   └── TMDB_movie_dataset_v11.csv (No subido debido a limitaciones de Github)
+│   │   └── TMDB_movie_dataset_v11.csv (no incluido en GitHub: demasiado pesado para el repositorio)
 │   │
 │   ├── processed/
 │   │   └── tmdb_limpio.csv
 │   │
 │   ├── train/
+│   │   └── train.csv
+│   │
 │   └── test/
+│       └── test.csv
 │
 ├── notebooks/
 │   ├── 01_Fuentes.ipynb
@@ -167,19 +170,23 @@ Proyecto_ML/
 ├── src/
 │   ├── data_processing.py
 │   ├── training.py
-|   └── evaluation.py
+│   └── evaluation.py
 │
 ├── models/
-│   └── final_model.pkl
+│   ├── final_model.pkl
+│   └── trained_model_1.pkl … trained_model_7.pkl
 │
 ├── docs/
-|   ├── memoria.md
-|   └── Presentacion - Presentación - Machine Learning.pdf
+│   ├── memoria.md
+│   ├── Presentación - Machine Learning.pdf
+│   └── imágenes de la memoria (image.png, image-1.png, …, image-5.png)
 │
 ├── requirements.txt
 │
 └── README.md
 ```
+
+Cada `trained_model_N.pkl` es uno de los modelos candidatos guardados durante la comparación en `training.py` (`trained_model_1.pkl` corresponde al baseline y los demás a los 6 algoritmos). `final_model.pkl` es el modelo elegido, reentrenado con todos los datos (train + test).
 
 ## 8. Instalación y ejecución
 
@@ -194,13 +201,13 @@ Proyecto_ML/
 Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/ShinyAmber/DS-ML.git
 ```
 
 Acceder a la carpeta del proyecto:
 
 ```bash
-cd Proyecto_ML
+cd DS-ML
 ```
 
 Instalar las dependencias:
